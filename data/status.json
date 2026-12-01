@@ -1,37 +1,37 @@
 {
- "updated": "2026-11-30T08:29:01Z",
+ "updated": "2026-12-01T02:11:16Z",
  "instances": [
   {
-   "url": "https://piped.kavin.rocks",
+   "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 63,
+   "ms": 234,
    "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
+   "type": "invidious",
+   "play": "ok",
+   "note": ""
   },
   {
    "url": "https://piped.video",
    "ok": true,
-   "ms": 74,
+   "ms": 104,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
-   "url": "https://yt.chocolatemoo53.com",
+   "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 189,
-   "code": 403,
-   "type": "invidious",
+   "ms": 120,
+   "code": 200,
+   "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 295,
+   "ms": 270,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -40,7 +40,7 @@
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 449,
+   "ms": 545,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -49,7 +49,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 889,
+   "ms": 874,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,7 +58,7 @@
   {
    "url": "https://inv.nadeko.net",
    "ok": true,
-   "ms": 1090,
+   "ms": 1089,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -67,7 +67,7 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1166,
+   "ms": 1259,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -76,7 +76,7 @@
   {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1289,
+   "ms": 1519,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -85,7 +85,7 @@
   {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 41,
+   "ms": 293,
    "code": 530,
    "type": "invidious",
    "play": "err",
