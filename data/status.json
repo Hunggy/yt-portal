@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-01T02:11:16Z",
+ "updated": "2026-12-02T02:38:17Z",
  "instances": [
   {
    "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 234,
+   "ms": 167,
    "code": 200,
    "type": "invidious",
    "play": "ok",
    "note": ""
   },
   {
+   "url": "https://piped.mha.fi",
+   "ok": true,
+   "ms": 199,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "URLError"
+  },
+  {
    "url": "https://piped.video",
    "ok": true,
-   "ms": 104,
+   "ms": 294,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,25 +31,16 @@
   {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 120,
+   "ms": 342,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
-   "url": "https://piped.mha.fi",
-   "ok": true,
-   "ms": 270,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "URLError"
-  },
-  {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 545,
+   "ms": 360,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -49,16 +49,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 874,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://inv.nadeko.net",
-   "ok": true,
-   "ms": 1089,
+   "ms": 522,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -67,29 +58,38 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1259,
+   "ms": 654,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://piped.adminforge.de",
+   "url": "https://inv.nadeko.net",
    "ok": true,
-   "ms": 1519,
+   "ms": 895,
    "code": 200,
-   "type": "piped",
+   "type": "invidious",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 293,
+   "ms": 140,
    "code": 530,
    "type": "invidious",
    "play": "err",
    "note": "HTTP 530"
+  },
+  {
+   "url": "https://piped.adminforge.de",
+   "ok": true,
+   "ms": 1004,
+   "code": 200,
+   "type": "piped",
+   "play": "err",
+   "note": "HTTP 410"
   },
   {
    "url": "https://inv-ygg.nadeko.net",
