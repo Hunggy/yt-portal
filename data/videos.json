@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:27:25Z",
+ "updated": "2026-12-04T07:57:30Z",
  "live": [],
  "channels": [
   {
@@ -85,6 +85,30 @@
    "name": "Honor of Kings Global Esports",
    "videos": [
     {
+     "id": "ydMRISfu4r0",
+     "title": "🎂A birthday away from home, yet the right people always make it special. 🥹💓#KNC2026 #shineHoK",
+     "published": "2026-12-04T06:00:07+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "2i7ggqGdAVw",
+     "title": "What an emotional roller coaster for Hero 🇨🇳! 🔥#BehindTheStage #KNC2026 #shineHoK #2026HoK",
+     "published": "2026-12-03T10:30:37+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "oPAK_SemJbA",
+     "title": "The match ended, the respect didn't. 🫡#KNC2026 #shineHoK #2026HoK #HonorofKings #HoKEsports",
+     "published": "2026-12-03T09:00:34+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "d7XjkfkfMuI",
+     "title": "#KNC2026 break time  = time to explore Penang! ✈️ #shineHoK #2026HoK #HonorofKings #HoKEsports",
+     "published": "2026-12-03T07:30:02+00:00",
+     "author": "HoK Esports"
+    },
+    {
      "id": "w75pKP3bYZM",
      "title": "L17 Building Academy Teams | HoK Global Esports Power-Up Program Esports Academy",
      "published": "2026-12-02T10:00:30+00:00",
@@ -131,30 +155,6 @@
      "title": "[BM] Honor of Kings Nation Clash 2026 | Playoffs Hari 3",
      "published": "2026-11-30T02:19:38+00:00",
      "author": "HoK Esports"
-    },
-    {
-     "id": "fzA_ccKOLBs",
-     "title": "[FIL] 2026 Honor of Kings Nation Clash | Playoffs Day 3",
-     "published": "2026-11-29T21:29:09+00:00",
-     "author": "HoK Esports"
-    },
-    {
-     "id": "93PvPJQjSoI",
-     "title": "[ID] Honor of Kings Nation Clash 2026 | Playoffs Hari ke-3",
-     "published": "2026-11-29T18:59:06+00:00",
-     "author": "HoK Esports"
-    },
-    {
-     "id": "y5_A-snm8Ow",
-     "title": "Fight for Honor!⚔️ We are the #KNC2026 Champions! 🏆#shineHoK #2026HoK #HonorofKings #HoKEsports",
-     "published": "2026-11-29T15:10:27+00:00",
-     "author": "HoK Esports"
-    },
-    {
-     "id": "9jbxqb5D3vo",
-     "title": "[EN] 2026 Honor of Kings Nation Clash | Playoffs Day 3",
-     "published": "2026-11-29T14:59:48+00:00",
-     "author": "HoK Esports"
     }
    ]
   },
@@ -162,6 +162,12 @@
    "id": "UCBR8-60-B28hp2BmDPdntcQ",
    "name": "YouTube",
    "videos": [
+    {
+     "id": "HAyxcfOnJP4",
+     "title": "@theflippist drew a flipbook to show where your #YouTubeRecap is hiding 📖✨ check the app now!",
+     "published": "2026-12-03T20:00:35+00:00",
+     "author": "YouTube"
+    },
     {
      "id": "r-pbRh7Rmdw",
      "title": "not everybody can be the talent and the interview...but @trixie can ✨ #ClioAwards",
@@ -226,12 +232,6 @@
      "id": "bywdvlhUtS4",
      "title": "@patrickisanavajo is keeping indigenous tradition alive and beautiful as ever",
      "published": "2026-11-28T14:00:29+00:00",
-     "author": "YouTube"
-    },
-    {
-     "id": "Gf7MIyp82tI",
-     "title": "@MatthewPatrick has a confession to make",
-     "published": "2026-11-27T22:00:37+00:00",
      "author": "YouTube"
     }
    ]
