@@ -1,28 +1,37 @@
 {
- "updated": "2026-12-04T07:57:43Z",
+ "updated": "2026-12-04T20:53:32Z",
  "instances": [
   {
    "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 272,
+   "ms": 327,
    "code": 200,
    "type": "invidious",
    "play": "ok",
    "note": ""
   },
   {
-   "url": "https://piped.video",
+   "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 128,
+   "ms": 148,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
-   "url": "https://piped.kavin.rocks",
+   "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 150,
+   "ms": 238,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "URLError"
+  },
+  {
+   "url": "https://piped.video",
+   "ok": true,
+   "ms": 442,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -31,25 +40,16 @@
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 487,
+   "ms": 553,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
-   "url": "https://piped.mha.fi",
-   "ok": true,
-   "ms": 562,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "URLError"
-  },
-  {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 803,
+   "ms": 832,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,7 +58,7 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1010,
+   "ms": 974,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -67,7 +67,7 @@
   {
    "url": "https://inv.nadeko.net",
    "ok": true,
-   "ms": 1122,
+   "ms": 1168,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -76,7 +76,7 @@
   {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 161,
+   "ms": 243,
    "code": 530,
    "type": "invidious",
    "play": "err",
@@ -85,7 +85,7 @@
   {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1399,
+   "ms": 1528,
    "code": 200,
    "type": "piped",
    "play": "err",
