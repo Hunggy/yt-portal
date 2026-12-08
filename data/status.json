@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-08T02:04:17Z",
+ "updated": "2026-12-08T18:33:22Z",
  "instances": [
   {
-   "url": "https://piped.video",
+   "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 83,
+   "ms": 444,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
-   "url": "https://piped.kavin.rocks",
+   "url": "https://piped.video",
    "ok": true,
-   "ms": 93,
+   "ms": 459,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,43 +22,43 @@
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 163,
+   "ms": 574,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://yt.chocolatemoo53.com",
-   "ok": true,
-   "ms": 196,
-   "code": 403,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 247,
+   "ms": 778,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
-   "note": ""
-  },
-  {
-   "url": "https://yewtu.be",
-   "ok": true,
-   "ms": 463,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
+   "note": "TimeoutError"
   },
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 717,
+   "ms": 852,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
+   "url": "https://inv.nadeko.net",
+   "ok": true,
+   "ms": 892,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
+   "url": "https://yewtu.be",
+   "ok": true,
+   "ms": 953,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -67,25 +67,25 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1037,
+   "ms": 1104,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://inv.nadeko.net",
+   "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 1110,
+   "ms": 2654,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
+   "note": "TimeoutError"
   },
   {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1148,
+   "ms": 1384,
    "code": 200,
    "type": "piped",
    "play": "err",
