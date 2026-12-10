@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-10T03:08:00Z",
+ "updated": "2026-12-10T22:51:19Z",
  "instances": [
+  {
+   "url": "https://yt.chocolatemoo53.com",
+   "ok": true,
+   "ms": 168,
+   "code": 200,
+   "type": "invidious",
+   "play": "ok",
+   "note": ""
+  },
+  {
+   "url": "https://piped.mha.fi",
+   "ok": true,
+   "ms": 128,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "URLError"
+  },
   {
    "url": "https://piped.video",
    "ok": true,
-   "ms": 120,
+   "ms": 185,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -13,61 +31,16 @@
   {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 121,
+   "ms": 319,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://yt.chocolatemoo53.com",
-   "ok": true,
-   "ms": 194,
-   "code": 403,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://piped.mha.fi",
-   "ok": true,
-   "ms": 321,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "URLError"
   },
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 486,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://invidious.tiekoetter.com",
-   "ok": true,
-   "ms": 898,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://piped.private.coffee",
-   "ok": true,
-   "ms": 1369,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "URLError"
-  },
-  {
-   "url": "https://inv.nadeko.net",
-   "ok": true,
-   "ms": 1376,
+   "ms": 354,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -76,16 +49,43 @@
   {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 9265,
+   "ms": 529,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
-   "note": "TimeoutError"
+   "note": ""
+  },
+  {
+   "url": "https://invidious.tiekoetter.com",
+   "ok": true,
+   "ms": 591,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
+   "url": "https://piped.private.coffee",
+   "ok": true,
+   "ms": 772,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "URLError"
+  },
+  {
+   "url": "https://inv.nadeko.net",
+   "ok": true,
+   "ms": 6683,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
   },
   {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1429,
+   "ms": 1301,
    "code": 200,
    "type": "piped",
    "play": "err",
