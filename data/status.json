@@ -1,19 +1,10 @@
 {
- "updated": "2026-12-11T15:12:00Z",
+ "updated": "2026-12-12T09:39:03Z",
  "instances": [
-  {
-   "url": "https://yt.chocolatemoo53.com",
-   "ok": true,
-   "ms": 215,
-   "code": 200,
-   "type": "invidious",
-   "play": "ok",
-   "note": ""
-  },
   {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 221,
+   "ms": 83,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,7 +13,7 @@
   {
    "url": "https://piped.video",
    "ok": true,
-   "ms": 224,
+   "ms": 109,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -31,25 +22,34 @@
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 354,
+   "ms": 151,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
+   "url": "https://yt.chocolatemoo53.com",
+   "ok": true,
+   "ms": 185,
+   "code": 403,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 438,
+   "ms": 263,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
-   "note": "TimeoutError"
+   "note": ""
   },
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 602,
+   "ms": 459,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,16 +58,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 722,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://inv.nadeko.net",
-   "ok": true,
-   "ms": 896,
+   "ms": 708,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -76,16 +67,25 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 982,
+   "ms": 1253,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
+   "url": "https://inv.nadeko.net",
+   "ok": true,
+   "ms": 1364,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1327,
+   "ms": 1061,
    "code": 200,
    "type": "piped",
    "play": "err",
