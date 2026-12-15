@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:12:42Z",
+ "updated": "2026-12-15T13:58:21Z",
  "live": [],
  "channels": [
   {
@@ -85,6 +85,12 @@
    "name": "Honor of Kings Global Esports",
    "videos": [
     {
+     "id": "0FQ9cabsB2Q",
+     "title": "Guest stars, dance floor, and Next stop: #KIC2026. ✈️See you in Jakarta!",
+     "published": "2026-12-15T10:00:32+00:00",
+     "author": "HoK Esports"
+    },
+    {
      "id": "meZ2ZaKgl_k",
      "title": "KIC2026 | Format Explainer",
      "published": "2026-12-09T04:00:07+00:00",
@@ -149,12 +155,6 @@
      "title": "L17 Building Academy Teams | HoK Global Esports Power-Up Program Esports Academy",
      "published": "2026-12-02T10:00:30+00:00",
      "author": "HoK Esports"
-    },
-    {
-     "id": "ebKCgUHzJns",
-     "title": "Talk it out, reset, move on. That's how a team gets ready for the next game. 🔥",
-     "published": "2026-12-02T09:00:04+00:00",
-     "author": "HoK Esports"
     }
    ]
   },
@@ -162,6 +162,12 @@
    "id": "UCBR8-60-B28hp2BmDPdntcQ",
    "name": "YouTube",
    "videos": [
+    {
+     "id": "3TohWTtQc0A",
+     "title": "all roads lead back to slime @slime_og",
+     "published": "2026-12-14T17:06:47+00:00",
+     "author": "YouTube"
+    },
     {
      "id": "Gg_D-x1hGA8",
      "title": "which one did you land on?",
@@ -226,12 +232,6 @@
      "id": "lMQ9JW-MGCk",
      "title": "coolest countdown we’ve seen @insaneshayne1",
      "published": "2026-12-06T02:00:20+00:00",
-     "author": "YouTube"
-    },
-    {
-     "id": "SbZh4_yDEok",
-     "title": "too many sick shots from @dontoliver’s new video, we had to add them all. 🔥 watch now",
-     "published": "2026-12-05T23:00:22+00:00",
      "author": "YouTube"
     }
    ]
