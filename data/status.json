@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T21:06:28Z",
+ "updated": "2026-12-17T05:56:04Z",
  "instances": [
   {
    "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 145,
+   "ms": 2353,
    "code": 200,
    "type": "invidious",
    "play": "ok",
@@ -13,7 +13,7 @@
   {
    "url": "https://piped.video",
    "ok": true,
-   "ms": 162,
+   "ms": 148,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,34 +22,43 @@
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 280,
+   "ms": 166,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://piped.kavin.rocks",
+   "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 297,
+   "ms": 394,
    "code": 200,
-   "type": "piped",
+   "type": "invidious",
    "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
+   "note": ""
   },
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 476,
+   "ms": 409,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
+   "url": "https://piped.kavin.rocks",
+   "ok": true,
+   "ms": 423,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 629,
+   "ms": 644,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,7 +67,7 @@
   {
    "url": "https://inv.nadeko.net",
    "ok": true,
-   "ms": 901,
+   "ms": 871,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -67,7 +76,7 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1092,
+   "ms": 1039,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -76,7 +85,7 @@
   {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1350,
+   "ms": 1280,
    "code": 200,
    "type": "piped",
    "play": "err",
@@ -102,15 +111,6 @@
   },
   {
    "url": "https://inv.tux.pizza",
-   "ok": false,
-   "ms": 0,
-   "code": 0,
-   "type": "invidious",
-   "play": "unknown",
-   "note": ""
-  },
-  {
-   "url": "https://invidious.f5.si",
    "ok": false,
    "ms": 0,
    "code": 0,
