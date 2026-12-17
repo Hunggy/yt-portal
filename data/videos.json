@@ -1,7 +1,163 @@
 {
- "updated": "2026-12-17T05:55:21Z",
+ "updated": "2026-12-17T13:10:11Z",
  "live": [],
  "channels": [
+  {
+   "id": "UCSBnP1q8kxHt6aVToh01bpg",
+   "name": "KPL 王者荣耀职业联赛",
+   "videos": [
+    {
+     "id": "rWkDwYIRnMQ",
+     "title": "2026年度王者荣耀巅峰之夜·暨KPL十周年庆典",
+     "published": "2026-11-15T21:55:37+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "oMMRzI1VMSM",
+     "title": "选手第一视角 | Player #2 POV",
+     "published": "2026-11-15T01:43:45+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "TgsHREtEWPI",
+     "title": "选手第一视角 | Player #1 POV",
+     "published": "2026-11-14T22:43:19+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "31zB-S8QdOo",
+     "title": "选手第一视角 | Player #8 POV",
+     "published": "2026-11-14T21:37:10+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "qc4Pl_MQN4I",
+     "title": "选手第一视角 | Player #7 POV",
+     "published": "2026-11-14T21:18:55+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "JOUFaYgQfKg",
+     "title": "选手第一视角 | Player #3 POV",
+     "published": "2026-11-14T21:05:28+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "3KyxueYEWnw",
+     "title": "选手第一视角 | Player #4 POV",
+     "published": "2026-11-14T20:37:04+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "V1MaicDVcrI",
+     "title": "选手第一视角 | Player #6 POV",
+     "published": "2026-11-14T19:42:07+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "_NcWUA9dMVc",
+     "title": "北京JDG vs 北京WB 3:4",
+     "published": "2026-11-14T19:34:24+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "k69K9qPhnLA",
+     "title": "选手第一视角 | Player #5 POV",
+     "published": "2026-11-14T19:24:22+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "g1-uhEW4RVE",
+     "title": "选手第一视角 | Player #9 POV",
+     "published": "2026-11-14T19:03:40+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "DnlcSTKRvJg",
+     "title": "选手第一视角 | Player #3 POV",
+     "published": "2026-11-08T20:03:34+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    }
+   ]
+  },
+  {
+   "id": "UCBqo62uoCQKO71QF6J2aNQA",
+   "name": "Honor of Kings Global Esports",
+   "videos": [
+    {
+     "id": "4sPtEFlglsg",
+     "title": "Backstage energy, guest star edition. 🕺 Warming up for #KIC2026!",
+     "published": "2026-12-17T10:00:39+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "0FQ9cabsB2Q",
+     "title": "Guest stars, dance floor, and Next stop: #KIC2026. ✈️See you in Jakarta!",
+     "published": "2026-12-15T10:00:32+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "meZ2ZaKgl_k",
+     "title": "KIC2026 | Format Explainer",
+     "published": "2026-12-09T04:00:07+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "G3ri-o_yFqg",
+     "title": "[EN] 2026 Honor of Kings International Championship  | Group Draw",
+     "published": "2026-12-08T22:45:09+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "cCfGIAk5ZN4",
+     "title": "L18 Match Review | HoK Global Esports Power-Up Program Esports Academy",
+     "published": "2026-12-08T10:00:30+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "pWZfGj5pm0Y",
+     "title": "A year of unforgettable moments, and the final chapter — #KIC2026 starts next! 🔥🔥",
+     "published": "2026-12-05T10:00:09+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "vPDeGYvQ7j4",
+     "title": "Guests assemble at #KNC2026! Guess who's up next at #KIC2026. 👀#shineHoK #2026HoK",
+     "published": "2026-12-04T10:00:39+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "GJCyayG_CNM",
+     "title": "Hometown heroes GKE 🇲🇾 meet the home crowd and receive the love they deserve at #KNC2026! ❤️",
+     "published": "2026-12-04T08:00:25+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "ydMRISfu4r0",
+     "title": "🎂A birthday away from home, yet the right people always make it special. 🥹💓#KNC2026 #shineHoK",
+     "published": "2026-12-04T06:00:07+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "2i7ggqGdAVw",
+     "title": "What an emotional roller coaster for Hero 🇨🇳! 🔥#BehindTheStage #KNC2026 #shineHoK #2026HoK",
+     "published": "2026-12-03T10:30:37+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "oPAK_SemJbA",
+     "title": "The match ended, the respect didn't. 🫡#KNC2026 #shineHoK #2026HoK #HonorofKings #HoKEsports",
+     "published": "2026-12-03T09:00:34+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "d7XjkfkfMuI",
+     "title": "#KNC2026 break time  = time to explore Penang! ✈️ #shineHoK #2026HoK #HonorofKings #HoKEsports",
+     "published": "2026-12-03T07:30:02+00:00",
+     "author": "HoK Esports"
+    }
+   ]
+  },
   {
    "id": "UCBR8-60-B28hp2BmDPdntcQ",
    "name": "YouTube",
