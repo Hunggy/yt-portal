@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:50:45Z",
+ "updated": "2026-12-18T22:01:23Z",
  "live": [],
  "channels": [
   {
@@ -163,6 +163,12 @@
    "name": "YouTube",
    "videos": [
     {
+     "id": "inUSXEeBo0k",
+     "title": "we hear you @LillySingh, we just don't want the sea witch to steal your voice",
+     "published": "2026-12-18T15:00:33+00:00",
+     "author": "YouTube"
+    },
+    {
      "id": "uO2yCibJr80",
      "title": "idk @LillySingh you've been looking iconic since day 1 to us",
      "published": "2026-12-17T17:00:59+00:00",
@@ -226,12 +232,6 @@
      "id": "dpolCzpQ_bk",
      "title": "you're officially invited to spend a weekend at Disneyland Paris ✨ #YouTubeCreatorCollective",
      "published": "2026-12-08T14:00:32+00:00",
-     "author": "YouTube"
-    },
-    {
-     "id": "grIgoqUa68M",
-     "title": "@ThisIsBamMargera died doing what he loved… listening to @dontoliver's new track, Vogue",
-     "published": "2026-12-07T23:16:50+00:00",
      "author": "YouTube"
     }
    ]
