@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-19T05:17:16Z",
+ "updated": "2026-12-19T12:14:48Z",
  "instances": [
   {
    "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 250,
+   "ms": 185,
    "code": 200,
    "type": "invidious",
    "play": "ok",
-   "note": ""
+   "note": "",
+   "ratio": 0.0,
+   "ratioTotal": 23,
+   "ratioSuccess": 0
+  },
+  {
+   "url": "https://piped.video",
+   "ok": true,
+   "ms": 121,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
   },
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 228,
+   "ms": 204,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,16 +34,7 @@
   {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 289,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://piped.video",
-   "ok": true,
-   "ms": 317,
+   "ms": 231,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -40,16 +43,16 @@
   {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 452,
+   "ms": 413,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
-   "note": "TimeoutError"
+   "note": ""
   },
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 647,
+   "ms": 765,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,16 +61,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 781,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://inv.nadeko.net",
-   "ok": true,
-   "ms": 947,
+   "ms": 795,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -76,16 +70,25 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1026,
+   "ms": 870,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
+   "url": "https://inv.nadeko.net",
+   "ok": true,
+   "ms": 896,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1797,
+   "ms": 1508,
    "code": 200,
    "type": "piped",
    "play": "err",
