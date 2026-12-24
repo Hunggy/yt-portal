@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-24T13:56:46Z",
+ "updated": "2026-12-24T22:58:09Z",
  "instances": [
   {
    "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 226,
+   "ms": 183,
    "code": 200,
    "type": "invidious",
    "play": "ok",
    "note": ""
   },
   {
-   "url": "https://piped.kavin.rocks",
+   "url": "https://piped.video",
    "ok": true,
-   "ms": 151,
+   "ms": 133,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,34 +22,34 @@
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 201,
+   "ms": 194,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://invidious.f5.si",
+   "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 297,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://piped.video",
-   "ok": true,
-   "ms": 430,
+   "ms": 198,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
+   "url": "https://invidious.f5.si",
+   "ok": true,
+   "ms": 271,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 468,
+   "ms": 555,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,7 +58,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 814,
+   "ms": 684,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -67,7 +67,7 @@
   {
    "url": "https://inv.nadeko.net",
    "ok": true,
-   "ms": 968,
+   "ms": 804,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -76,7 +76,7 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 1067,
+   "ms": 932,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -85,7 +85,7 @@
   {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1399,
+   "ms": 1365,
    "code": 200,
    "type": "piped",
    "play": "err",
