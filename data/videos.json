@@ -1,7 +1,163 @@
 {
- "updated": "2026-12-25T06:05:17Z",
+ "updated": "2026-12-25T13:51:55Z",
  "live": [],
  "channels": [
+  {
+   "id": "UCSBnP1q8kxHt6aVToh01bpg",
+   "name": "KPL 王者荣耀职业联赛",
+   "videos": [
+    {
+     "id": "m-DjZ_8PnjE",
+     "title": "选手第一视角 | Player #9 POV",
+     "published": "2026-12-24T09:52:04+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "AhHPK83CwjE",
+     "title": "选手第一视角 | Player #8 POV",
+     "published": "2026-12-24T09:51:46+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "B5WmSuonPHM",
+     "title": "选手第一视角 | Player #7 POV",
+     "published": "2026-12-24T09:51:29+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "cQpvpi4RIb0",
+     "title": "选手第一视角 | Player #6 POV",
+     "published": "2026-12-24T09:51:12+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "Plwb3unZpAE",
+     "title": "选手第一视角 | Player #5 POV",
+     "published": "2026-12-24T09:50:54+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "fLnWGWH387Y",
+     "title": "选手第一视角 | Player #4 POV",
+     "published": "2026-12-24T09:50:38+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "41NuiBao5eg",
+     "title": "选手第一视角 | Player #3 POV",
+     "published": "2026-12-24T09:50:21+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "B7GtFEohEzY",
+     "title": "选手第一视角 | Player #2 POV",
+     "published": "2026-12-24T09:50:04+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "B5MgrXwUIXI",
+     "title": "选手第一视角 | Player #1 POV",
+     "published": "2026-12-24T09:49:46+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "uFWpCuXT6jg",
+     "title": "重播 | Replay (Next Live: Dec 30, 14:00 UTC+8) WE vs DYG",
+     "published": "2026-12-22T23:48:25+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "rWkDwYIRnMQ",
+     "title": "2026年度王者荣耀巅峰之夜·暨KPL十周年庆典",
+     "published": "2026-11-15T21:55:37+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    },
+    {
+     "id": "oMMRzI1VMSM",
+     "title": "选手第一视角 | Player #2 POV",
+     "published": "2026-11-15T01:43:45+00:00",
+     "author": "KPL王者荣耀职业联赛"
+    }
+   ]
+  },
+  {
+   "id": "UCBqo62uoCQKO71QF6J2aNQA",
+   "name": "Honor of Kings Global Esports",
+   "videos": [
+    {
+     "id": "-sn6W25OQiw",
+     "title": "POV: Your ranked opponent is a #KIC2026 pro. 💀",
+     "published": "2026-12-25T13:39:16+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "UEszMnHwPYE",
+     "title": "See you tomorrow at Tennis Indoor Stadium, GBK! 💃 #KIC2026",
+     "published": "2026-12-25T11:00:06+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "NtTUr9yEDoo",
+     "title": "Tomorrow's gameday but need more scrims. 🙏🏻",
+     "published": "2026-12-25T10:00:04+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "jQeO6CKg--0",
+     "title": "Merry Christmas from the #KIC2026 players! 🎄",
+     "published": "2026-12-25T08:06:19+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "1CiU91Gz4eg",
+     "title": "Ready to meet 🇲🇾 GKE.Guiyu's #KIC2025 FMVP skin? 🏆 See you on Dec 26 at #KIC2026!",
+     "published": "2026-12-25T07:00:27+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "QAytpY-5QsA",
+     "title": "Ours to Take | KIC2026 Cinematic Video",
+     "published": "2026-12-25T06:00:22+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "g4OL1bObR_A",
+     "title": "🤝 UNITED AS ONE, READY FOR MORE! 🔥",
+     "published": "2026-12-25T02:00:29+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "xoJ5Hz7optA",
+     "title": "🎬 Winter calls for a good K-drama at #KIC2026 — don't miss 🇮🇩 BTR.ZhanQ & 🇮🇩 KAGE.Senkoo!",
+     "published": "2026-12-24T13:00:01+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "R-YcbhAeDwY",
+     "title": "2026王者荣耀世界冠军杯小组赛第一天",
+     "published": "2026-12-24T12:49:16+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "Q4hp8PZ1BGg",
+     "title": "⚡ ALL GAMERS GLOBAL IS READY TO RUMBLE! 🔥",
+     "published": "2026-12-24T10:00:27+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "WPJlRV-H6oc",
+     "title": "[MS] 2026 Honor of Kings International Championship | Peringkat Kumpulan Hari 1",
+     "published": "2026-12-24T09:50:27+00:00",
+     "author": "HoK Esports"
+    },
+    {
+     "id": "ofjnwrEUTxI",
+     "title": "[PH] 2026 Honor of Kings International Championship | Group Stage - Araw 1",
+     "published": "2026-12-24T09:41:39+00:00",
+     "author": "HoK Esports"
+    }
+   ]
+  },
   {
    "id": "UCBR8-60-B28hp2BmDPdntcQ",
    "name": "YouTube",
