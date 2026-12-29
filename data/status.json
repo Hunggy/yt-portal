@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T07:12:23Z",
+ "updated": "2026-12-29T20:00:20Z",
  "instances": [
-  {
-   "url": "https://yt.chocolatemoo53.com",
-   "ok": true,
-   "ms": 243,
-   "code": 200,
-   "type": "invidious",
-   "play": "ok",
-   "note": ""
-  },
   {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 124,
+   "ms": 117,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
+   "url": "https://piped.video",
+   "ok": true,
+   "ms": 118,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,7 +22,7 @@
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 212,
+   "ms": 361,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -31,25 +31,16 @@
   {
    "url": "https://invidious.f5.si",
    "ok": true,
-   "ms": 277,
+   "ms": 440,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
-   "url": "https://piped.video",
-   "ok": true,
-   "ms": 483,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 527,
+   "ms": 571,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,7 +49,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 886,
+   "ms": 867,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -67,47 +58,20 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 991,
+   "ms": 949,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://inv.nadeko.net",
-   "ok": true,
-   "ms": 1541,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1447,
+   "ms": 1554,
    "code": 200,
    "type": "piped",
    "play": "err",
    "note": "HTTP 410"
-  },
-  {
-   "url": "https://inv-ygg.nadeko.net",
-   "ok": false,
-   "ms": 0,
-   "code": 0,
-   "type": "invidious",
-   "play": "unknown",
-   "note": ""
-  },
-  {
-   "url": "https://inv.nadeko.ygg",
-   "ok": false,
-   "ms": 0,
-   "code": 0,
-   "type": "invidious",
-   "play": "unknown",
-   "note": ""
   },
   {
    "url": "https://inv.tux.pizza",
