@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T20:00:20Z",
+ "updated": "2026-12-30T06:34:28Z",
  "instances": [
+  {
+   "url": "https://yt.chocolatemoo53.com",
+   "ok": true,
+   "ms": 178,
+   "code": 200,
+   "type": "invidious",
+   "play": "ok",
+   "note": ""
+  },
   {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 117,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://piped.video",
-   "ok": true,
-   "ms": 118,
+   "ms": 176,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -22,25 +22,25 @@
   {
    "url": "https://piped.mha.fi",
    "ok": true,
-   "ms": 361,
+   "ms": 331,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://invidious.f5.si",
+   "url": "https://piped.video",
    "ok": true,
-   "ms": 440,
+   "ms": 433,
    "code": 200,
-   "type": "invidious",
+   "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 571,
+   "ms": 463,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -49,7 +49,7 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 867,
+   "ms": 745,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,20 +58,56 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 949,
+   "ms": 767,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
+   "url": "https://inv.nadeko.net",
+   "ok": true,
+   "ms": 854,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
+   "url": "https://invidious.f5.si",
+   "ok": true,
+   "ms": 909,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1554,
+   "ms": 1639,
    "code": 200,
    "type": "piped",
    "play": "err",
    "note": "HTTP 410"
+  },
+  {
+   "url": "https://inv-ygg.nadeko.net",
+   "ok": false,
+   "ms": 0,
+   "code": 0,
+   "type": "invidious",
+   "play": "unknown",
+   "note": ""
+  },
+  {
+   "url": "https://inv.nadeko.ygg",
+   "ok": false,
+   "ms": 0,
+   "code": 0,
+   "type": "invidious",
+   "play": "unknown",
+   "note": ""
   },
   {
    "url": "https://inv.tux.pizza",
