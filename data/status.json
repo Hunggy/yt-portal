@@ -1,28 +1,19 @@
 {
- "updated": "2026-12-30T19:35:53Z",
+ "updated": "2026-12-31T06:27:19Z",
  "instances": [
   {
    "url": "https://yt.chocolatemoo53.com",
    "ok": true,
-   "ms": 333,
+   "ms": 187,
    "code": 200,
    "type": "invidious",
    "play": "ok",
    "note": ""
   },
   {
-   "url": "https://piped.mha.fi",
-   "ok": true,
-   "ms": 153,
-   "code": 200,
-   "type": "piped",
-   "play": "unknown",
-   "note": "URLError"
-  },
-  {
    "url": "https://piped.kavin.rocks",
    "ok": true,
-   "ms": 205,
+   "ms": 100,
    "code": 200,
    "type": "piped",
    "play": "unknown",
@@ -31,16 +22,25 @@
   {
    "url": "https://piped.video",
    "ok": true,
-   "ms": 207,
+   "ms": 107,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "API 未开放 (HTTP 403)"
   },
   {
+   "url": "https://piped.mha.fi",
+   "ok": true,
+   "ms": 279,
+   "code": 200,
+   "type": "piped",
+   "play": "unknown",
+   "note": "URLError"
+  },
+  {
    "url": "https://yewtu.be",
    "ok": true,
-   "ms": 523,
+   "ms": 543,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -49,7 +49,16 @@
   {
    "url": "https://invidious.tiekoetter.com",
    "ok": true,
-   "ms": 947,
+   "ms": 888,
+   "code": 200,
+   "type": "invidious",
+   "play": "unknown",
+   "note": "API 未开放 (HTTP 403)"
+  },
+  {
+   "url": "https://inv.nadeko.net",
+   "ok": true,
+   "ms": 1030,
    "code": 200,
    "type": "invidious",
    "play": "unknown",
@@ -58,34 +67,16 @@
   {
    "url": "https://piped.private.coffee",
    "ok": true,
-   "ms": 957,
+   "ms": 1245,
    "code": 200,
    "type": "piped",
    "play": "unknown",
    "note": "URLError"
   },
   {
-   "url": "https://inv.nadeko.net",
-   "ok": true,
-   "ms": 1018,
-   "code": 200,
-   "type": "invidious",
-   "play": "unknown",
-   "note": "API 未开放 (HTTP 403)"
-  },
-  {
-   "url": "https://invidious.f5.si",
-   "ok": true,
-   "ms": 373,
-   "code": 521,
-   "type": "invidious",
-   "play": "err",
-   "note": "HTTP 521"
-  },
-  {
    "url": "https://piped.adminforge.de",
    "ok": true,
-   "ms": 1435,
+   "ms": 1594,
    "code": 200,
    "type": "piped",
    "play": "err",
@@ -111,6 +102,15 @@
   },
   {
    "url": "https://inv.tux.pizza",
+   "ok": false,
+   "ms": 0,
+   "code": 0,
+   "type": "invidious",
+   "play": "unknown",
+   "note": ""
+  },
+  {
+   "url": "https://invidious.f5.si",
    "ok": false,
    "ms": 0,
    "code": 0,
